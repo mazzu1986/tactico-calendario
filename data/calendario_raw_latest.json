@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-11-27T15:25:39.943956+00:00",
-  "finestra_data_da": "2026-11-24",
-  "finestra_data_a": "2026-12-07",
+  "generato_il_utc": "2026-11-28T14:24:58.698053+00:00",
+  "finestra_data_da": "2026-11-25",
+  "finestra_data_a": "2026-12-08",
   "campionati": [
     {
       "lega": "Serie A",
@@ -19,9 +19,9 @@
           "data": "2026-11-27",
           "ora_utc": "19:45",
           "giornata": 13,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Frosinone Calcio",
@@ -29,9 +29,9 @@
           "data": "2026-11-28",
           "ora_utc": "14:00",
           "giornata": 13,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Torino FC",
@@ -232,9 +232,9 @@
           "data": "2026-11-27",
           "ora_utc": "20:00",
           "giornata": 12,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Leeds United FC",
@@ -545,9 +545,9 @@
           "data": "2026-11-27",
           "ora_utc": "20:00",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "Real Betis Balompié",
@@ -555,9 +555,9 @@
           "data": "2026-11-28",
           "ora_utc": "13:00",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Málaga CF",
@@ -777,9 +777,9 @@
           "data": "2026-11-27",
           "ora_utc": "19:30",
           "giornata": 11,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "1. FC Köln",
@@ -969,9 +969,9 @@
           "data": "2026-11-27",
           "ora_utc": "19:45",
           "giornata": 12,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Angers SCO",
