@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-07T17:23:12.304844+00:00",
-  "finestra_data_da": "2026-12-04",
-  "finestra_data_a": "2026-12-17",
+  "generato_il_utc": "2026-12-08T16:58:51.536162+00:00",
+  "finestra_data_da": "2026-12-05",
+  "finestra_data_a": "2026-12-18",
   "campionati": [
     {
       "lega": "Serie A",
@@ -9,20 +9,11 @@
       "errore": null,
       "giornate_presenti": [
         14,
-        15
+        15,
+        16
       ],
       "giornata": 14,
       "partite": [
-        {
-          "casa_fd": "Bologna FC 1909",
-          "trasferta_fd": "AS Roma",
-          "data": "2026-12-04",
-          "ora_utc": "19:45",
-          "giornata": 14,
-          "stato": "FINISHED",
-          "gol_casa": 1,
-          "gol_trasferta": 0
-        },
         {
           "casa_fd": "AC Monza",
           "trasferta_fd": "Como 1907",
@@ -99,9 +90,9 @@
           "data": "2026-12-07",
           "ora_utc": "17:30",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "ACF Fiorentina",
@@ -109,9 +100,9 @@
           "data": "2026-12-07",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Udinese Calcio",
@@ -209,6 +200,26 @@
           "data": "2026-12-14",
           "ora_utc": "19:45",
           "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Frosinone Calcio",
+          "trasferta_fd": "SS Lazio",
+          "data": "2026-12-18",
+          "ora_utc": "17:30",
+          "giornata": 16,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "US Lecce",
+          "trasferta_fd": "FC Internazionale Milano",
+          "data": "2026-12-18",
+          "ora_utc": "19:45",
+          "giornata": 16,
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
@@ -439,16 +450,6 @@
       "giornata": 8,
       "partite": [
         {
-          "casa_fd": "Deportivo Alavés",
-          "trasferta_fd": "RCD Espanyol de Barcelona",
-          "data": "2026-12-04",
-          "ora_utc": "20:00",
-          "giornata": 15,
-          "stato": "FINISHED",
-          "gol_casa": 2,
-          "gol_trasferta": 2
-        },
-        {
           "casa_fd": "Real Racing Club de Santander",
           "trasferta_fd": "RC Deportivo La Coruña",
           "data": "2026-12-05",
@@ -534,9 +535,9 @@
           "data": "2026-12-07",
           "ora_utc": "20:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 6,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Rayo Vallecano de Madrid",
@@ -656,20 +657,11 @@
       "errore": null,
       "giornate_presenti": [
         12,
-        13
+        13,
+        14
       ],
       "giornata": 12,
       "partite": [
-        {
-          "casa_fd": "FC Bayern München",
-          "trasferta_fd": "SC Paderborn 07",
-          "data": "2026-12-04",
-          "ora_utc": "19:30",
-          "giornata": 12,
-          "stato": "FINISHED",
-          "gol_casa": 1,
-          "gol_trasferta": 0
-        },
         {
           "casa_fd": "1. FC Union Berlin",
           "trasferta_fd": "Hamburger SV",
@@ -839,6 +831,16 @@
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
+        },
+        {
+          "casa_fd": "FC Bayern München",
+          "trasferta_fd": "SV Werder Bremen",
+          "data": "2026-12-18",
+          "ora_utc": "19:30",
+          "giornata": 14,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
         }
       ]
     },
@@ -852,16 +854,6 @@
       ],
       "giornata": 13,
       "partite": [
-        {
-          "casa_fd": "Toulouse FC",
-          "trasferta_fd": "Paris Saint-Germain FC",
-          "data": "2026-12-04",
-          "ora_utc": "19:45",
-          "giornata": 13,
-          "stato": "FINISHED",
-          "gol_casa": 0,
-          "gol_trasferta": 2
-        },
         {
           "casa_fd": "Lille OSC",
           "trasferta_fd": "AJ Auxerre",
