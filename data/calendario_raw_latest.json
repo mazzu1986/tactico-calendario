@@ -1,48 +1,27 @@
 {
-  "generato_il_utc": "2026-12-10T21:09:23.525027+00:00",
-  "finestra_data_da": "2026-12-07",
-  "finestra_data_a": "2026-12-20",
+  "generato_il_utc": "2026-12-11T22:13:21.186917+00:00",
+  "finestra_data_da": "2026-12-08",
+  "finestra_data_a": "2026-12-21",
   "campionati": [
     {
       "lega": "Serie A",
       "fd_code": "SA",
       "errore": null,
       "giornate_presenti": [
-        14,
         15,
         16
       ],
-      "giornata": 14,
+      "giornata": 15,
       "partite": [
-        {
-          "casa_fd": "Venezia FC",
-          "trasferta_fd": "US Sassuolo Calcio",
-          "data": "2026-12-07",
-          "ora_utc": "17:30",
-          "giornata": 14,
-          "stato": "FINISHED",
-          "gol_casa": 2,
-          "gol_trasferta": 1
-        },
-        {
-          "casa_fd": "ACF Fiorentina",
-          "trasferta_fd": "Cagliari Calcio",
-          "data": "2026-12-07",
-          "ora_utc": "19:45",
-          "giornata": 14,
-          "stato": "FINISHED",
-          "gol_casa": 3,
-          "gol_trasferta": 1
-        },
         {
           "casa_fd": "Udinese Calcio",
           "trasferta_fd": "Frosinone Calcio",
           "data": "2026-12-11",
           "ora_utc": "19:45",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "Cagliari Calcio",
@@ -435,6 +414,16 @@
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Chelsea FC",
+          "trasferta_fd": "Aston Villa FC",
+          "data": "2026-12-21",
+          "ora_utc": "20:00",
+          "giornata": 16,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
         }
       ]
     },
@@ -444,22 +433,11 @@
       "errore": null,
       "giornate_presenti": [
         8,
-        15,
         16,
         17
       ],
       "giornata": 8,
       "partite": [
-        {
-          "casa_fd": "Sevilla FC",
-          "trasferta_fd": "Málaga CF",
-          "data": "2026-12-07",
-          "ora_utc": "20:00",
-          "giornata": 15,
-          "stato": "FINISHED",
-          "gol_casa": 6,
-          "gol_trasferta": 1
-        },
         {
           "casa_fd": "Rayo Vallecano de Madrid",
           "trasferta_fd": "Athletic Club",
@@ -476,9 +454,9 @@
           "data": "2026-12-11",
           "ora_utc": "20:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Levante UD",
@@ -659,6 +637,16 @@
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Athletic Club",
+          "trasferta_fd": "Real Betis Balompié",
+          "data": "2026-12-21",
+          "ora_utc": "20:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
         }
       ]
     },
@@ -678,9 +666,9 @@
           "data": "2026-12-11",
           "ora_utc": "19:30",
           "giornata": 13,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "SC Paderborn 07",
@@ -869,9 +857,9 @@
           "data": "2026-12-11",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Paris Saint-Germain FC",
