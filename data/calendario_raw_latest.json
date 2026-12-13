@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-12T20:56:02.621451+00:00",
-  "finestra_data_da": "2026-12-09",
-  "finestra_data_a": "2026-12-22",
+  "generato_il_utc": "2026-12-13T20:09:59.217846+00:00",
+  "finestra_data_da": "2026-12-10",
+  "finestra_data_a": "2026-12-23",
   "campionati": [
     {
       "lega": "Serie A",
@@ -19,9 +19,9 @@
           "data": "2026-12-11",
           "ora_utc": "19:45",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "Cagliari Calcio",
@@ -49,8 +49,8 @@
           "data": "2026-12-12",
           "ora_utc": "19:45",
           "giornata": 15,
-          "stato": "IN_PLAY",
-          "gol_casa": 0,
+          "stato": "FINISHED",
+          "gol_casa": 2,
           "gol_trasferta": 1
         },
         {
@@ -59,9 +59,9 @@
           "data": "2026-12-13",
           "ora_utc": "11:30",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "FC Internazionale Milano",
@@ -69,9 +69,9 @@
           "data": "2026-12-13",
           "ora_utc": "14:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "Parma Calcio 1913",
@@ -79,9 +79,9 @@
           "data": "2026-12-13",
           "ora_utc": "17:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "SSC Napoli",
@@ -89,9 +89,9 @@
           "data": "2026-12-13",
           "ora_utc": "19:45",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Atalanta BC",
@@ -271,9 +271,9 @@
           "data": "2026-12-13",
           "ora_utc": "14:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Brighton & Hove Albion FC",
@@ -281,9 +281,9 @@
           "data": "2026-12-13",
           "ora_utc": "14:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Arsenal FC",
@@ -291,9 +291,9 @@
           "data": "2026-12-13",
           "ora_utc": "14:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 4,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Coventry City FC",
@@ -301,9 +301,9 @@
           "data": "2026-12-13",
           "ora_utc": "16:30",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 0,
+          "gol_trasferta": 6
         },
         {
           "casa_fd": "Crystal Palace FC",
@@ -311,9 +311,9 @@
           "data": "2026-12-13",
           "ora_utc": "19:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 1,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Hull City AFC",
@@ -432,31 +432,20 @@
       "fd_code": "PD",
       "errore": null,
       "giornate_presenti": [
-        8,
         16,
         17
       ],
-      "giornata": 8,
+      "giornata": 16,
       "partite": [
-        {
-          "casa_fd": "Rayo Vallecano de Madrid",
-          "trasferta_fd": "Athletic Club",
-          "data": "2026-12-09",
-          "ora_utc": "19:00",
-          "giornata": 8,
-          "stato": "FINISHED",
-          "gol_casa": 0,
-          "gol_trasferta": 5
-        },
         {
           "casa_fd": "Elche CF",
           "trasferta_fd": "Sevilla FC",
           "data": "2026-12-11",
           "ora_utc": "20:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Levante UD",
@@ -494,8 +483,8 @@
           "data": "2026-12-12",
           "ora_utc": "20:00",
           "giornata": 16,
-          "stato": "IN_PLAY",
-          "gol_casa": 0,
+          "stato": "FINISHED",
+          "gol_casa": 1,
           "gol_trasferta": 1
         },
         {
@@ -504,9 +493,9 @@
           "data": "2026-12-13",
           "ora_utc": "13:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "RC Deportivo La Coruña",
@@ -514,9 +503,9 @@
           "data": "2026-12-13",
           "ora_utc": "15:15",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Real Sociedad de Fútbol",
@@ -524,9 +513,9 @@
           "data": "2026-12-13",
           "ora_utc": "17:30",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Real Madrid CF",
@@ -534,9 +523,9 @@
           "data": "2026-12-13",
           "ora_utc": "20:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "RCD Espanyol de Barcelona",
@@ -666,9 +655,9 @@
           "data": "2026-12-11",
           "ora_utc": "19:30",
           "giornata": 13,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "SC Paderborn 07",
@@ -726,9 +715,9 @@
           "data": "2026-12-13",
           "ora_utc": "14:30",
           "giornata": 13,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 4
         },
         {
           "casa_fd": "TSG 1899 Hoffenheim",
@@ -736,9 +725,9 @@
           "data": "2026-12-13",
           "ora_utc": "16:30",
           "giornata": 13,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "SV Werder Bremen",
@@ -746,9 +735,9 @@
           "data": "2026-12-13",
           "ora_utc": "18:30",
           "giornata": 13,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 0,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "FC Bayern München",
@@ -877,9 +866,9 @@
           "data": "2026-12-12",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "IN_PLAY",
-          "gol_casa": 0,
-          "gol_trasferta": 1
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Angers SCO",
@@ -887,7 +876,7 @@
           "data": "2026-12-12",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "IN_PLAY",
+          "stato": "FINISHED",
           "gol_casa": 1,
           "gol_trasferta": 0
         },
@@ -897,9 +886,9 @@
           "data": "2026-12-12",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "IN_PLAY",
+          "stato": "FINISHED",
           "gol_casa": 0,
-          "gol_trasferta": 0
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Le Havre AC",
@@ -907,8 +896,8 @@
           "data": "2026-12-12",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "IN_PLAY",
-          "gol_casa": 1,
+          "stato": "FINISHED",
+          "gol_casa": 2,
           "gol_trasferta": 0
         },
         {
@@ -917,9 +906,9 @@
           "data": "2026-12-13",
           "ora_utc": "14:00",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Stade Rennais FC 1901",
@@ -927,9 +916,9 @@
           "data": "2026-12-13",
           "ora_utc": "16:15",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 4,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Olympique Lyonnais",
@@ -937,9 +926,9 @@
           "data": "2026-12-13",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 0,
+          "gol_trasferta": 0
         }
       ]
     }
