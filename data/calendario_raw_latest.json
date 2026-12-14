@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-13T20:09:59.217846+00:00",
-  "finestra_data_da": "2026-12-10",
-  "finestra_data_a": "2026-12-23",
+  "generato_il_utc": "2026-12-14T23:05:16.412196+00:00",
+  "finestra_data_da": "2026-12-11",
+  "finestra_data_a": "2026-12-24",
   "campionati": [
     {
       "lega": "Serie A",
@@ -89,9 +89,9 @@
           "data": "2026-12-13",
           "ora_utc": "19:45",
           "giornata": 15,
-          "stato": "IN_PLAY",
-          "gol_casa": 0,
-          "gol_trasferta": 0
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Atalanta BC",
@@ -99,9 +99,9 @@
           "data": "2026-12-14",
           "ora_utc": "17:30",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Juventus FC",
@@ -109,9 +109,9 @@
           "data": "2026-12-14",
           "ora_utc": "19:45",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Frosinone Calcio",
@@ -311,9 +311,9 @@
           "data": "2026-12-13",
           "ora_utc": "19:00",
           "giornata": 15,
-          "stato": "IN_PLAY",
-          "gol_casa": 1,
-          "gol_trasferta": 0
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Hull City AFC",
@@ -321,9 +321,9 @@
           "data": "2026-12-14",
           "ora_utc": "20:00",
           "giornata": 15,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Brentford FC",
@@ -523,8 +523,8 @@
           "data": "2026-12-13",
           "ora_utc": "20:00",
           "giornata": 16,
-          "stato": "IN_PLAY",
-          "gol_casa": 0,
+          "stato": "FINISHED",
+          "gol_casa": 5,
           "gol_trasferta": 0
         },
         {
@@ -533,9 +533,9 @@
           "data": "2026-12-14",
           "ora_utc": "20:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Sevilla FC",
@@ -735,9 +735,9 @@
           "data": "2026-12-13",
           "ora_utc": "18:30",
           "giornata": 13,
-          "stato": "IN_PLAY",
+          "stato": "FINISHED",
           "gol_casa": 0,
-          "gol_trasferta": 2
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "FC Bayern München",
@@ -926,9 +926,9 @@
           "data": "2026-12-13",
           "ora_utc": "19:45",
           "giornata": 14,
-          "stato": "IN_PLAY",
-          "gol_casa": 0,
-          "gol_trasferta": 0
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 2
         }
       ]
     }
