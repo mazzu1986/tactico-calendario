@@ -1,38 +1,17 @@
 {
-  "generato_il_utc": "2026-12-17T11:50:16.555296+00:00",
-  "finestra_data_da": "2026-12-14",
-  "finestra_data_a": "2026-12-27",
+  "generato_il_utc": "2026-12-18T11:30:15.489097+00:00",
+  "finestra_data_da": "2026-12-15",
+  "finestra_data_a": "2026-12-28",
   "campionati": [
     {
       "lega": "Serie A",
       "fd_code": "SA",
       "errore": null,
       "giornate_presenti": [
-        15,
         16
       ],
-      "giornata": 15,
+      "giornata": 16,
       "partite": [
-        {
-          "casa_fd": "Atalanta BC",
-          "trasferta_fd": "Genoa CFC",
-          "data": "2026-12-14",
-          "ora_utc": "17:30",
-          "giornata": 15,
-          "stato": "FINISHED",
-          "gol_casa": 3,
-          "gol_trasferta": 0
-        },
-        {
-          "casa_fd": "Juventus FC",
-          "trasferta_fd": "AC Monza",
-          "data": "2026-12-14",
-          "ora_utc": "19:45",
-          "giornata": 15,
-          "stato": "FINISHED",
-          "gol_casa": 1,
-          "gol_trasferta": 2
-        },
         {
           "casa_fd": "Frosinone Calcio",
           "trasferta_fd": "SS Lazio",
@@ -140,22 +119,11 @@
       "fd_code": "PL",
       "errore": null,
       "giornate_presenti": [
-        15,
         16,
         17
       ],
-      "giornata": 15,
+      "giornata": 16,
       "partite": [
-        {
-          "casa_fd": "Hull City AFC",
-          "trasferta_fd": "Tottenham Hotspur FC",
-          "data": "2026-12-14",
-          "ora_utc": "20:00",
-          "giornata": 15,
-          "stato": "FINISHED",
-          "gol_casa": 2,
-          "gol_trasferta": 0
-        },
         {
           "casa_fd": "Brentford FC",
           "trasferta_fd": "Newcastle United FC",
@@ -363,21 +331,10 @@
       "fd_code": "PD",
       "errore": null,
       "giornate_presenti": [
-        16,
         17
       ],
-      "giornata": 16,
+      "giornata": 17,
       "partite": [
-        {
-          "casa_fd": "RCD Espanyol de Barcelona",
-          "trasferta_fd": "RC Celta de Vigo",
-          "data": "2026-12-14",
-          "ora_utc": "20:00",
-          "giornata": 16,
-          "stato": "FINISHED",
-          "gol_casa": 1,
-          "gol_trasferta": 1
-        },
         {
           "casa_fd": "Sevilla FC",
           "trasferta_fd": "Real Racing Club de Santander",
