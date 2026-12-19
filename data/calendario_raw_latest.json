@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-18T11:30:15.489097+00:00",
-  "finestra_data_da": "2026-12-15",
-  "finestra_data_a": "2026-12-28",
+  "generato_il_utc": "2026-12-19T10:55:16.444959+00:00",
+  "finestra_data_da": "2026-12-16",
+  "finestra_data_a": "2026-12-29",
   "campionati": [
     {
       "lega": "Serie A",
@@ -18,9 +18,9 @@
           "data": "2026-12-18",
           "ora_utc": "17:30",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 6
         },
         {
           "casa_fd": "US Lecce",
@@ -28,9 +28,9 @@
           "data": "2026-12-18",
           "ora_utc": "19:45",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 5
         },
         {
           "casa_fd": "US Sassuolo Calcio",
@@ -120,7 +120,8 @@
       "errore": null,
       "giornate_presenti": [
         16,
-        17
+        17,
+        18
       ],
       "giornata": 16,
       "partite": [
@@ -323,6 +324,36 @@
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Hull City AFC",
+          "trasferta_fd": "Leeds United FC",
+          "data": "2026-12-29",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Tottenham Hotspur FC",
+          "trasferta_fd": "Brighton & Hove Albion FC",
+          "data": "2026-12-29",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Everton FC",
+          "trasferta_fd": "Manchester City FC",
+          "data": "2026-12-29",
+          "ora_utc": "20:15",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
         }
       ]
     },
@@ -452,9 +483,9 @@
           "data": "2026-12-18",
           "ora_utc": "19:30",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "SV 07 Elversberg",
