@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-20T10:59:29.624021+00:00",
-  "finestra_data_da": "2026-12-17",
-  "finestra_data_a": "2026-12-30",
+  "generato_il_utc": "2026-12-21T13:23:19.623158+00:00",
+  "finestra_data_da": "2026-12-18",
+  "finestra_data_a": "2026-12-31",
   "campionati": [
     {
       "lega": "Serie A",
@@ -68,9 +68,9 @@
           "data": "2026-12-20",
           "ora_utc": "11:30",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "Torino FC",
@@ -78,9 +78,9 @@
           "data": "2026-12-20",
           "ora_utc": "14:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Venezia FC",
@@ -88,9 +88,9 @@
           "data": "2026-12-20",
           "ora_utc": "14:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Genoa CFC",
@@ -98,9 +98,9 @@
           "data": "2026-12-20",
           "ora_utc": "17:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 0,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Atalanta BC",
@@ -108,9 +108,9 @@
           "data": "2026-12-20",
           "ora_utc": "19:45",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 2
         }
       ]
     },
@@ -181,9 +181,9 @@
           "data": "2026-12-20",
           "ora_utc": "14:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 4,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Nottingham Forest FC",
@@ -191,9 +191,9 @@
           "data": "2026-12-20",
           "ora_utc": "14:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Sunderland AFC",
@@ -201,9 +201,9 @@
           "data": "2026-12-20",
           "ora_utc": "14:00",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Arsenal FC",
@@ -211,9 +211,9 @@
           "data": "2026-12-20",
           "ora_utc": "16:30",
           "giornata": 16,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Chelsea FC",
@@ -482,9 +482,9 @@
           "data": "2026-12-20",
           "ora_utc": "13:00",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "RC Celta de Vigo",
@@ -492,9 +492,9 @@
           "data": "2026-12-20",
           "ora_utc": "15:15",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 0,
+          "gol_trasferta": 2
         },
         {
           "casa_fd": "Getafe CF",
@@ -502,9 +502,9 @@
           "data": "2026-12-20",
           "ora_utc": "17:30",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Deportivo Alavés",
@@ -512,9 +512,9 @@
           "data": "2026-12-20",
           "ora_utc": "17:30",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "RC Deportivo La Coruña",
@@ -522,9 +522,9 @@
           "data": "2026-12-20",
           "ora_utc": "20:00",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 0,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "Athletic Club",
@@ -613,9 +613,9 @@
           "data": "2026-12-20",
           "ora_utc": "14:30",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "1. FC Union Berlin",
@@ -623,9 +623,9 @@
           "data": "2026-12-20",
           "ora_utc": "16:30",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 5
         },
         {
           "casa_fd": "FC Schalke 04",
@@ -633,9 +633,9 @@
           "data": "2026-12-20",
           "ora_utc": "18:30",
           "giornata": 14,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 1
         }
       ]
     },
