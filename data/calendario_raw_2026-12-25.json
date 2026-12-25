@@ -1,0 +1,651 @@
+{
+  "generato_il_utc": "2026-12-25T12:28:29.736311+00:00",
+  "finestra_data_da": "2026-12-22",
+  "finestra_data_a": "2027-01-04",
+  "campionati": [
+    {
+      "lega": "Serie A",
+      "fd_code": "SA",
+      "errore": null,
+      "giornate_presenti": [
+        17
+      ],
+      "giornata": 17,
+      "partite": [
+        {
+          "casa_fd": "Cagliari Calcio",
+          "trasferta_fd": "Genoa CFC",
+          "data": "2027-01-02",
+          "ora_utc": "11:30",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Torino FC",
+          "trasferta_fd": "Venezia FC",
+          "data": "2027-01-02",
+          "ora_utc": "14:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "ACF Fiorentina",
+          "trasferta_fd": "SS Lazio",
+          "data": "2027-01-02",
+          "ora_utc": "14:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "AS Roma",
+          "trasferta_fd": "Frosinone Calcio",
+          "data": "2027-01-02",
+          "ora_utc": "17:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "AC Monza",
+          "trasferta_fd": "AC Milan",
+          "data": "2027-01-02",
+          "ora_utc": "19:45",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "FC Internazionale Milano",
+          "trasferta_fd": "US Sassuolo Calcio",
+          "data": "2027-01-03",
+          "ora_utc": "11:30",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Udinese Calcio",
+          "trasferta_fd": "Atalanta BC",
+          "data": "2027-01-03",
+          "ora_utc": "14:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Como 1907",
+          "trasferta_fd": "US Lecce",
+          "data": "2027-01-03",
+          "ora_utc": "14:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Parma Calcio 1913",
+          "trasferta_fd": "SSC Napoli",
+          "data": "2027-01-03",
+          "ora_utc": "17:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Bologna FC 1909",
+          "trasferta_fd": "Juventus FC",
+          "data": "2027-01-03",
+          "ora_utc": "19:45",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        }
+      ]
+    },
+    {
+      "lega": "Premier League",
+      "fd_code": "PL",
+      "errore": null,
+      "giornate_presenti": [
+        17,
+        18,
+        19
+      ],
+      "giornata": 17,
+      "partite": [
+        {
+          "casa_fd": "Aston Villa FC",
+          "trasferta_fd": "Leeds United FC",
+          "data": "2026-12-26",
+          "ora_utc": "12:30",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Everton FC",
+          "trasferta_fd": "Sunderland AFC",
+          "data": "2026-12-26",
+          "ora_utc": "15:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Fulham FC",
+          "trasferta_fd": "Brighton & Hove Albion FC",
+          "data": "2026-12-26",
+          "ora_utc": "15:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Tottenham Hotspur FC",
+          "trasferta_fd": "AFC Bournemouth",
+          "data": "2026-12-26",
+          "ora_utc": "15:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Ipswich Town FC",
+          "trasferta_fd": "Brentford FC",
+          "data": "2026-12-26",
+          "ora_utc": "15:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Hull City AFC",
+          "trasferta_fd": "Liverpool FC",
+          "data": "2026-12-26",
+          "ora_utc": "17:30",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Newcastle United FC",
+          "trasferta_fd": "Manchester City FC",
+          "data": "2026-12-26",
+          "ora_utc": "20:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Coventry City FC",
+          "trasferta_fd": "Chelsea FC",
+          "data": "2026-12-27",
+          "ora_utc": "14:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Manchester United FC",
+          "trasferta_fd": "Nottingham Forest FC",
+          "data": "2026-12-27",
+          "ora_utc": "16:30",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Crystal Palace FC",
+          "trasferta_fd": "Arsenal FC",
+          "data": "2026-12-27",
+          "ora_utc": "19:00",
+          "giornata": 17,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Hull City AFC",
+          "trasferta_fd": "Leeds United FC",
+          "data": "2026-12-29",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Tottenham Hotspur FC",
+          "trasferta_fd": "Brighton & Hove Albion FC",
+          "data": "2026-12-29",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Everton FC",
+          "trasferta_fd": "Manchester City FC",
+          "data": "2026-12-29",
+          "ora_utc": "20:15",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Fulham FC",
+          "trasferta_fd": "Arsenal FC",
+          "data": "2026-12-30",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Coventry City FC",
+          "trasferta_fd": "Brentford FC",
+          "data": "2026-12-30",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Newcastle United FC",
+          "trasferta_fd": "Nottingham Forest FC",
+          "data": "2026-12-30",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Manchester United FC",
+          "trasferta_fd": "Sunderland AFC",
+          "data": "2026-12-30",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Crystal Palace FC",
+          "trasferta_fd": "AFC Bournemouth",
+          "data": "2026-12-30",
+          "ora_utc": "19:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Aston Villa FC",
+          "trasferta_fd": "Liverpool FC",
+          "data": "2026-12-30",
+          "ora_utc": "20:15",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Ipswich Town FC",
+          "trasferta_fd": "Chelsea FC",
+          "data": "2026-12-30",
+          "ora_utc": "20:15",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Leeds United FC",
+          "trasferta_fd": "Everton FC",
+          "data": "2027-01-01",
+          "ora_utc": "20:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Brighton & Hove Albion FC",
+          "trasferta_fd": "Manchester United FC",
+          "data": "2027-01-02",
+          "ora_utc": "12:30",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Brentford FC",
+          "trasferta_fd": "Crystal Palace FC",
+          "data": "2027-01-02",
+          "ora_utc": "15:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Arsenal FC",
+          "trasferta_fd": "Ipswich Town FC",
+          "data": "2027-01-02",
+          "ora_utc": "15:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Sunderland AFC",
+          "trasferta_fd": "Hull City AFC",
+          "data": "2027-01-02",
+          "ora_utc": "15:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Liverpool FC",
+          "trasferta_fd": "Coventry City FC",
+          "data": "2027-01-02",
+          "ora_utc": "15:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Nottingham Forest FC",
+          "trasferta_fd": "Fulham FC",
+          "data": "2027-01-02",
+          "ora_utc": "15:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "AFC Bournemouth",
+          "trasferta_fd": "Aston Villa FC",
+          "data": "2027-01-02",
+          "ora_utc": "17:30",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Chelsea FC",
+          "trasferta_fd": "Newcastle United FC",
+          "data": "2027-01-03",
+          "ora_utc": "14:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Manchester City FC",
+          "trasferta_fd": "Tottenham Hotspur FC",
+          "data": "2027-01-03",
+          "ora_utc": "16:30",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        }
+      ]
+    },
+    {
+      "lega": "La Liga",
+      "fd_code": "PD",
+      "errore": null,
+      "giornate_presenti": [
+        18
+      ],
+      "giornata": 18,
+      "partite": [
+        {
+          "casa_fd": "Rayo Vallecano de Madrid",
+          "trasferta_fd": "Club Atlético de Madrid",
+          "data": "2027-01-02",
+          "ora_utc": "13:00",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Levante UD",
+          "trasferta_fd": "Valencia CF",
+          "data": "2027-01-02",
+          "ora_utc": "15:15",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Real Sociedad de Fútbol",
+          "trasferta_fd": "CA Osasuna",
+          "data": "2027-01-02",
+          "ora_utc": "17:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "RCD Espanyol de Barcelona",
+          "trasferta_fd": "FC Barcelona",
+          "data": "2027-01-02",
+          "ora_utc": "20:00",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Villarreal CF",
+          "trasferta_fd": "Sevilla FC",
+          "data": "2027-01-03",
+          "ora_utc": "13:00",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Real Madrid CF",
+          "trasferta_fd": "Getafe CF",
+          "data": "2027-01-03",
+          "ora_utc": "15:15",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Real Racing Club de Santander",
+          "trasferta_fd": "Athletic Club",
+          "data": "2027-01-03",
+          "ora_utc": "17:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Málaga CF",
+          "trasferta_fd": "Elche CF",
+          "data": "2027-01-03",
+          "ora_utc": "17:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "RC Celta de Vigo",
+          "trasferta_fd": "RC Deportivo La Coruña",
+          "data": "2027-01-03",
+          "ora_utc": "20:00",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Real Betis Balompié",
+          "trasferta_fd": "Deportivo Alavés",
+          "data": "2027-01-04",
+          "ora_utc": "20:00",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        }
+      ]
+    },
+    {
+      "lega": "Bundesliga",
+      "fd_code": "BL1",
+      "errore": null,
+      "giornate_presenti": [],
+      "giornata": null,
+      "partite": []
+    },
+    {
+      "lega": "Ligue 1",
+      "fd_code": "FL1",
+      "errore": null,
+      "giornate_presenti": [
+        15
+      ],
+      "giornata": 15,
+      "partite": [
+        {
+          "casa_fd": "Stade Brestois 29",
+          "trasferta_fd": "Olympique de Marseille",
+          "data": "2027-01-02",
+          "ora_utc": "16:00",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "ES Troyes AC",
+          "trasferta_fd": "Stade Rennais FC 1901",
+          "data": "2027-01-02",
+          "ora_utc": "20:00",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Toulouse FC",
+          "trasferta_fd": "Angers SCO",
+          "data": "2027-01-02",
+          "ora_utc": "20:00",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "AS Monaco FC",
+          "trasferta_fd": "OGC Nice",
+          "data": "2027-01-02",
+          "ora_utc": "20:00",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "FC Lorient",
+          "trasferta_fd": "AJ Auxerre",
+          "data": "2027-01-02",
+          "ora_utc": "20:00",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Le Mans FC",
+          "trasferta_fd": "Olympique Lyonnais",
+          "data": "2027-01-03",
+          "ora_utc": "14:00",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Paris FC",
+          "trasferta_fd": "Le Havre AC",
+          "data": "2027-01-03",
+          "ora_utc": "16:15",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Lille OSC",
+          "trasferta_fd": "RC Strasbourg Alsace",
+          "data": "2027-01-03",
+          "ora_utc": "16:15",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Racing Club de Lens",
+          "trasferta_fd": "Paris Saint-Germain FC",
+          "data": "2027-01-03",
+          "ora_utc": "19:45",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        }
+      ]
+    }
+  ]
+}
