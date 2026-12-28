@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-27T11:56:53.237617+00:00",
-  "finestra_data_da": "2026-12-24",
-  "finestra_data_a": "2027-01-06",
+  "generato_il_utc": "2026-12-28T14:41:12.752995+00:00",
+  "finestra_data_da": "2026-12-25",
+  "finestra_data_a": "2027-01-07",
   "campionati": [
     {
       "lega": "Serie A",
@@ -192,6 +192,26 @@
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
+        },
+        {
+          "casa_fd": "US Sassuolo Calcio",
+          "trasferta_fd": "Udinese Calcio",
+          "data": "2027-01-07",
+          "ora_utc": "17:30",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "SSC Napoli",
+          "trasferta_fd": "Cagliari Calcio",
+          "data": "2027-01-07",
+          "ora_utc": "19:45",
+          "giornata": 18,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
         }
       ]
     },
@@ -283,9 +303,9 @@
           "data": "2026-12-27",
           "ora_utc": "14:00",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 3
         },
         {
           "casa_fd": "Manchester United FC",
@@ -293,9 +313,9 @@
           "data": "2026-12-27",
           "ora_utc": "16:30",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 2,
+          "gol_trasferta": 0
         },
         {
           "casa_fd": "Crystal Palace FC",
@@ -303,9 +323,9 @@
           "data": "2026-12-27",
           "ora_utc": "19:00",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 1,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Hull City AFC",
@@ -592,6 +612,16 @@
           "trasferta_fd": "Manchester City FC",
           "data": "2027-01-06",
           "ora_utc": "20:15",
+          "giornata": 20,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Manchester United FC",
+          "trasferta_fd": "Newcastle United FC",
+          "data": "2027-01-07",
+          "ora_utc": "20:00",
           "giornata": 20,
           "stato": "TIMED",
           "gol_casa": null,
