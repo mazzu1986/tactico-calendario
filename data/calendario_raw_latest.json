@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-28T14:41:12.752995+00:00",
-  "finestra_data_da": "2026-12-25",
-  "finestra_data_a": "2027-01-07",
+  "generato_il_utc": "2026-12-29T13:48:30.497599+00:00",
+  "finestra_data_da": "2026-12-26",
+  "finestra_data_a": "2027-01-08",
   "campionati": [
     {
       "lega": "Serie A",
@@ -634,7 +634,8 @@
       "fd_code": "PD",
       "errore": null,
       "giornate_presenti": [
-        18
+        18,
+        19
       ],
       "giornata": 18,
       "partite": [
@@ -737,6 +738,16 @@
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Elche CF",
+          "trasferta_fd": "Getafe CF",
+          "data": "2027-01-08",
+          "ora_utc": "20:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
         }
       ]
     },
@@ -744,9 +755,22 @@
       "lega": "Bundesliga",
       "fd_code": "BL1",
       "errore": null,
-      "giornate_presenti": [],
-      "giornata": null,
-      "partite": []
+      "giornate_presenti": [
+        15
+      ],
+      "giornata": 15,
+      "partite": [
+        {
+          "casa_fd": "Borussia Dortmund",
+          "trasferta_fd": "1. FSV Mainz 05",
+          "data": "2027-01-08",
+          "ora_utc": "19:30",
+          "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        }
+      ]
     },
     {
       "lega": "Ligue 1",
