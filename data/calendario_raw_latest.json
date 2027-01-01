@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2026-12-31T13:20:32.616675+00:00",
-  "finestra_data_da": "2026-12-28",
-  "finestra_data_a": "2027-01-10",
+  "generato_il_utc": "2027-01-01T13:51:25.047224+00:00",
+  "finestra_data_da": "2026-12-29",
+  "finestra_data_a": "2027-01-11",
   "campionati": [
     {
       "lega": "Serie A",
@@ -288,6 +288,26 @@
           "casa_fd": "FC Internazionale Milano",
           "trasferta_fd": "Juventus FC",
           "data": "2027-01-10",
+          "ora_utc": "19:45",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Cagliari Calcio",
+          "trasferta_fd": "US Sassuolo Calcio",
+          "data": "2027-01-11",
+          "ora_utc": "17:30",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Udinese Calcio",
+          "trasferta_fd": "SSC Napoli",
+          "data": "2027-01-11",
           "ora_utc": "19:45",
           "giornata": 19,
           "stato": "TIMED",
@@ -803,6 +823,16 @@
           "casa_fd": "CA Osasuna",
           "trasferta_fd": "FC Barcelona",
           "data": "2027-01-10",
+          "ora_utc": "20:00",
+          "giornata": 19,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "Sevilla FC",
+          "trasferta_fd": "RC Celta de Vigo",
+          "data": "2027-01-11",
           "ora_utc": "20:00",
           "giornata": 19,
           "stato": "TIMED",
