@@ -1,7 +1,7 @@
 {
-  "generato_il_utc": "2027-01-01T13:51:25.047224+00:00",
-  "finestra_data_da": "2026-12-29",
-  "finestra_data_a": "2027-01-11",
+  "generato_il_utc": "2027-01-02T12:30:11.191680+00:00",
+  "finestra_data_da": "2026-12-30",
+  "finestra_data_a": "2027-01-12",
   "campionati": [
     {
       "lega": "Serie A",
@@ -20,9 +20,9 @@
           "data": "2027-01-02",
           "ora_utc": "11:30",
           "giornata": 17,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "IN_PLAY",
+          "gol_casa": 1,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Torino FC",
@@ -328,36 +328,6 @@
       "giornata": 18,
       "partite": [
         {
-          "casa_fd": "Hull City AFC",
-          "trasferta_fd": "Leeds United FC",
-          "data": "2026-12-29",
-          "ora_utc": "19:30",
-          "giornata": 18,
-          "stato": "FINISHED",
-          "gol_casa": 0,
-          "gol_trasferta": 5
-        },
-        {
-          "casa_fd": "Tottenham Hotspur FC",
-          "trasferta_fd": "Brighton & Hove Albion FC",
-          "data": "2026-12-29",
-          "ora_utc": "19:30",
-          "giornata": 18,
-          "stato": "FINISHED",
-          "gol_casa": 1,
-          "gol_trasferta": 1
-        },
-        {
-          "casa_fd": "Everton FC",
-          "trasferta_fd": "Manchester City FC",
-          "data": "2026-12-29",
-          "ora_utc": "20:15",
-          "giornata": 18,
-          "stato": "FINISHED",
-          "gol_casa": 0,
-          "gol_trasferta": 0
-        },
-        {
           "casa_fd": "Fulham FC",
           "trasferta_fd": "Arsenal FC",
           "data": "2026-12-30",
@@ -433,9 +403,9 @@
           "data": "2027-01-01",
           "ora_utc": "20:00",
           "giornata": 19,
-          "stato": "TIMED",
-          "gol_casa": null,
-          "gol_trasferta": null
+          "stato": "FINISHED",
+          "gol_casa": 3,
+          "gol_trasferta": 1
         },
         {
           "casa_fd": "Brighton & Hove Albion FC",
@@ -846,7 +816,8 @@
       "fd_code": "BL1",
       "errore": null,
       "giornate_presenti": [
-        15
+        15,
+        16
       ],
       "giornata": 15,
       "partite": [
@@ -936,6 +907,46 @@
           "data": "2027-01-10",
           "ora_utc": "16:30",
           "giornata": 15,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "RB Leipzig",
+          "trasferta_fd": "VfB Stuttgart",
+          "data": "2027-01-12",
+          "ora_utc": "17:30",
+          "giornata": 16,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "1. FSV Mainz 05",
+          "trasferta_fd": "TSG 1899 Hoffenheim",
+          "data": "2027-01-12",
+          "ora_utc": "19:30",
+          "giornata": 16,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "FC Augsburg",
+          "trasferta_fd": "Borussia Mönchengladbach",
+          "data": "2027-01-12",
+          "ora_utc": "19:30",
+          "giornata": 16,
+          "stato": "TIMED",
+          "gol_casa": null,
+          "gol_trasferta": null
+        },
+        {
+          "casa_fd": "1. FC Köln",
+          "trasferta_fd": "Borussia Dortmund",
+          "data": "2027-01-12",
+          "ora_utc": "19:30",
+          "giornata": 16,
           "stato": "TIMED",
           "gol_casa": null,
           "gol_trasferta": null
